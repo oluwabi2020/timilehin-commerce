@@ -1,6 +1,6 @@
 # Timilehin Commerce
 
-A responsive React storefront for modern furniture, lighting and home accessories.
+A responsive React e-commerce storefront for modern furniture, lighting and home accessories.
 
 ## Project Overview
 
@@ -17,7 +17,7 @@ Timilehin Commerce is a demonstration e-commerce storefront designed to provide 
 ## Features
 
 - Responsive navigation
-- Product search, category filters and sorting
+- Product search, category filtering and sorting
 - Product quick view
 - Shopping cart with quantity controls
 - Wishlist with local storage persistence
@@ -25,44 +25,33 @@ Timilehin Commerce is a demonstration e-commerce storefront designed to provide 
 - Newsletter form feedback
 - AI shopping assistant interface
 
-## AI Integration and Testing
+## TensorPass AI Connect Integration
 
-TensorPass AI Connect was integrated into the project to explore AI-powered shopping assistance.
+I integrated the TensorPass AI Connect SDK into the project and attempted to connect an AI shopping assistant.
 
-During testing:
-- AI Wallet connection was established.
-- Gemini account authentication was completed.
-- Chat completion requests returned HTTP 503 errors, including `provider_down` and `plan_unavailable`.
-- Successful AI response generation could not be verified.
+During testing, wallet connection and Gemini authentication succeeded. However, chat completion requests returned HTTP 503 provider errors, preventing me from verifying successful AI responses.
 
-The integration remains a work in progress.
-
-The provider error and proposed improvements were documented in the TensorPass repository:
+I documented my observations and submitted a related feature request to the TensorPass AI Connect repository:
 
 [Issue #1623 – Improve error feedback and recovery guidance for AI provider failures](https://github.com/tensorpass/aiconnect/issues/1623)
 
 ## Run Locally
 
-1. Clone the repository.
-2. Install dependencies:
-
 ```bash
 npm install
 ```
 
-3. Create a `.env` file in the project root:
+Create a `.env` file in the project root and configure your TensorPass site key:
 
 ```env
 REACT_APP_TENSORPASS_SITE_KEY=your_site_key
 ```
 
-4. Start the development server:
+Then run:
 
 ```bash
 npm start
 ```
-
-5. Open `http://localhost:3000`.
 
 ## Production Build
 
@@ -74,6 +63,4 @@ The production files are created in the `build` folder.
 
 ## Project Status
 
-The storefront and shopping interface have been developed. The TensorPass AI Connect integration has been attempted and tested, but AI chat functionality remains unverified because of the provider errors described above.
-
-This is a demonstration project. The checkout is a preview and does not process real payments.
+The storefront interface and shopping features have been developed. The AI assistant integration remains experimental because successful AI chat responses could not be verified during testing.
